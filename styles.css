@@ -1,0 +1,291 @@
+body{
+    margin:0;
+    text-align: center;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: #d5ffc7;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 40px;
+    height:70px;   
+    position: sticky; 
+    top:0;
+    z-index: 1000;
+    background-color: #d5ffc7;
+}
+
+#logo{
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    margin-left: -20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.nav-links a:hover{
+    background: #D7D7D7;
+}
+
+
+.hero-section{
+    background-image:linear-gradient(to right, white 0%, transparent 15%, transparent 70%, white 110%),
+    url("bentre.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#text h1,
+#text p{ 
+    text-shadow: 1px 0px 10px black;
+    color:white;
+    border-radius: 8px;
+    padding:5px 10px;
+    text-align: center;
+}
+
+#heading{
+    font-size: 40px;
+    background-color: green;
+}
+
+#para{
+    font-size: 15px;
+    background-color: green;
+    margin:0 auto;
+    width: 280px;
+}
+
+.about-section{
+    background-color: white;
+    margin: 0px;
+    padding-top: 30px;
+}
+
+#introduction-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#intro-head1{
+    color:#283F24;
+    margin:0;
+    margin-bottom: 10px;
+}
+
+#intro-head3{
+    color:#276F27;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+#info-p{
+    color:black;
+    text-shadow: 0 0 0 ;
+    width: 600px;
+    margin: 0;
+}
+
+.about-box{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+
+.inner-abt-box{
+    background-color: #E5EEE4;
+    height: 380px;
+    width: 340px;
+    margin:50px 0 0 0px;
+    border-radius: 8px;
+}
+
+
+.inner-abt-box i{
+    margin-top: 30px;
+    font-size: 25px;
+    color:white;
+
+    width:60px;
+    height:50px;
+    border-radius: 50%;
+    border: 10px solid #3D5316;
+    background-color: #3D5316;
+    padding-top: 10px;
+}
+
+.inner-abt-box p{
+    color:black;
+    text-shadow: 0 0 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (max-width:768px) {
+
+    .navbar {
+            flex-direction: column;
+        }
+
+    .about-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .inner-abt-box {
+        width: 90%;
+        margin: 20px 0;
+    }
+
+}
+
+
+.inner-abt-box {
+    transition: .3s;
+}
+
+.inner-abt-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .15);
+}
+
+.attractions{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    height:600px;
+    gap:20px;
+}
+
+.attractions-card{
+    width: 360px;
+    height: 500px;
+    background-color: #F5F5DC;
+    border-radius: 8px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.attractions-container{
+    display: flex;
+    justify-content: center;
+    gap:30px
+}
+
+.card-content{
+    padding:20px;
+    text-align: center;
+    font-size: 15px;
+    display: block;
+}
+
+.attractions-card img{
+    overflow: hidden;
+    object-fit: cover;
+    width: 100%;
+    height: 200px;
+}
+
+.attractions-card:hover{
+    transform:translateY(-8px);
+}
+
+
+
+@media (max-width:768px){
+
+    .attractions-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .attractions-card{
+        width:90%;
+        margin:20px 0;
+    }
+
+    .attractions {
+        height: 2300px;
+    }
+
+}
+.cuisine {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    gap: 20px;
+}
+
+.cuisine-card {
+    width: 360px;
+    height: 500px;
+    background-color: #F5F5DC;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.cuisine-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.cuisine-card img {
+    overflow: hidden;
+    object-fit: cover;
+    width: 100%;
+    height: 200px;
+}
+
+.cuisine-card p{
+    color: black;
+        text-shadow: 0 0 0;
+        text-align: center;
+        font-size: 14px;
+}
+
+@media (max-width:768px) {
+
+    .cuisine-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cuisine-card {
+        width: 90%;
+        margin: 20px 0;
+    }
+
+    .cuisine {
+        height: 2300px;
+    }
+
+}
+
+.cuisine-card:hover{
+    transform: translateY(-8px);
+}
